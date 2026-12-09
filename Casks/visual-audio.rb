@@ -1,6 +1,6 @@
 cask "visual-audio" do
-  version "0.4.0"
-  sha256 "7665500878dc312abbad6c41af4152bbd3bda4dd60129f68be1268af951719c3"
+  version "0.5.0"
+  sha256 "3f16624a28d6fe7ca192adaf2c7ce86d939f807ad50db925b3e070242d3085e9"
 
   url "https://github.com/vothanhdat/mac-audio-visualize/releases/download/v#{version}/VisualAudio-#{version}.zip"
   name "VisualAudio"
