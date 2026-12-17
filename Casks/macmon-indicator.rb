@@ -1,6 +1,6 @@
 cask "macmon-indicator" do
-  version "0.1.17"
-  sha256 "218c6d6c89984bf133db976d74468626c66fd115f256026107ea6479c56bd7a7"
+  version "0.1.18"
+  sha256 "d1628a67eb1e489151047300f2f0faec1c5b4fa069a2c0ba4ffb3d1d78760cf9"
 
   url "https://github.com/vothanhdat/macmon-menubar/releases/download/v#{version}/MacMon-Indicator-#{version}.zip"
   name "MacMon Indicator"
